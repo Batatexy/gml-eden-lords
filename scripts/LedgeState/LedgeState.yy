@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"LedgeState",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"LedgeState",
+  "parent":{
+    "name":"PlayerStates",
+    "path":"folders/Scripts/PlayerStates.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

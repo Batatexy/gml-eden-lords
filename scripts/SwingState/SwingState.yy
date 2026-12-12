@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"SwingState",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"SwingState",
+  "parent":{
+    "name":"PlayerStates",
+    "path":"folders/Scripts/PlayerStates.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

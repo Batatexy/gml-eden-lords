@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"SndPunch1",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.3290703,
+  "exportDir":"",
+  "name":"SndPunch1",
+  "parent":{
+    "name":"Combat",
+    "path":"folders/Sounds/Combat.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"SndPunch1.ogg",
+  "volume":1.0,
+}

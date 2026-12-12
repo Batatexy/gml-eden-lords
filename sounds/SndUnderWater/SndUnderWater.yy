@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"SndUnderWater",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":85.18206,
+  "exportDir":"",
+  "name":"SndUnderWater",
+  "parent":{
+    "name":"Ambient",
+    "path":"folders/Sounds/Ambient.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"SndUnderWater.ogg",
+  "volume":1.0,
+}

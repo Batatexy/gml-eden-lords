@@ -1,0 +1,1 @@
+type = lightTypesEnum.TORCH

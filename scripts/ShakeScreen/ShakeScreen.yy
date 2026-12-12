@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"ShakeScreen",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"ShakeScreen",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

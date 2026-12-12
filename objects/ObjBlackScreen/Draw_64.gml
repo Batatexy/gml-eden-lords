@@ -1,0 +1,13 @@
+draw_set_alpha(alpha)
+draw_rectangle_colour(
+	0, 
+	0, 
+	global.gameWidth, 
+	global.gameHeight, 
+	c_black, 
+	c_black, 
+	c_black, 
+	c_black, 
+	false
+)
+draw_set_alpha(1)

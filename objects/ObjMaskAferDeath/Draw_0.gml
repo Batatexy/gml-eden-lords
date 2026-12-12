@@ -1,0 +1,1 @@
+draw_sprite_ext(spriteIndex, imageIndex, x, y - ((bbox_bottom - bbox_top) / 2), image_xscale, 1, 0, c_white, 1)

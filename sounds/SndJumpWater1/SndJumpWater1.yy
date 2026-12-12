@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"SndJumpWater1",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":4.6653514,
+  "exportDir":"",
+  "name":"SndJumpWater1",
+  "parent":{
+    "name":"Steps",
+    "path":"folders/Sounds/Steps.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"SndJumpWater1.wav",
+  "volume":1.0,
+}

@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"CopyrightSndBlock4",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":1.2166893,
+  "exportDir":"",
+  "name":"CopyrightSndBlock4",
+  "parent":{
+    "name":"Deflect",
+    "path":"folders/Sounds/Deflect.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"CopyrightSndBlock4.ogg",
+  "volume":1.0,
+}

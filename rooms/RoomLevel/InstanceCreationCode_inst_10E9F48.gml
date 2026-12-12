@@ -1,0 +1,1 @@
+//skills = [true, false, false]

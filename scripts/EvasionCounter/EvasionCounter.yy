@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"EvasionCounter",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"EvasionCounter",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

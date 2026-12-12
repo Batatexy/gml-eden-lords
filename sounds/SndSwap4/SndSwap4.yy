@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"SndSwap4",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.6355782,
+  "exportDir":"",
+  "name":"SndSwap4",
+  "parent":{
+    "name":"Swap",
+    "path":"folders/Sounds/Swap.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"SndSwap4.wav",
+  "volume":1.0,
+}

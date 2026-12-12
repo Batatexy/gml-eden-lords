@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"StaminaRecovery",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"StaminaRecovery",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

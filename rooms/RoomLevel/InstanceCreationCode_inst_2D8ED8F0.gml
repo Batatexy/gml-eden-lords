@@ -1,0 +1,1 @@
+item = itemsEnum.STONE3

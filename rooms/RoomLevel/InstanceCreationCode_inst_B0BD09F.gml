@@ -1,0 +1,1 @@
+sound = ObjSounds.ambients[ambientsEnum.FORESTLOW].sound

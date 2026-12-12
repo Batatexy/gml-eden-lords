@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"BlockState",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"BlockState",
+  "parent":{
+    "name":"PlayerStates",
+    "path":"folders/Scripts/PlayerStates.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

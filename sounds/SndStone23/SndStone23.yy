@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"SndStone23",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.4060544,
+  "exportDir":"",
+  "name":"SndStone23",
+  "parent":{
+    "name":"Stone",
+    "path":"folders/Sounds/Steps/Stone.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"SndStone23.wav",
+  "volume":0.7,
+}

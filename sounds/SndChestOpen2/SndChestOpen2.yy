@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"SndChestOpen2",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.9559184,
+  "exportDir":"",
+  "name":"SndChestOpen2",
+  "parent":{
+    "name":"Chest",
+    "path":"folders/Sounds/Chest.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"SndChestOpen2.wav",
+  "volume":0.75,
+}

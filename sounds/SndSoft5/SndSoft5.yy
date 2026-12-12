@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"SndSoft5",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.3188889,
+  "exportDir":"",
+  "name":"SndSoft5",
+  "parent":{
+    "name":"Soft",
+    "path":"folders/Sounds/Steps/Soft.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"SndSoft5.wav",
+  "volume":1.0,
+}

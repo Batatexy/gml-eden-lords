@@ -1,0 +1,1 @@
+sound = ObjSounds.ambients[ambientsEnum.CAVE].sound

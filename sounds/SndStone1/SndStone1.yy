@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"SndStone1",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.33893424,
+  "exportDir":"",
+  "name":"SndStone1",
+  "parent":{
+    "name":"Stone",
+    "path":"folders/Sounds/Steps/Stone.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"SndStone1.wav",
+  "volume":0.7,
+}

@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"CopyrightSndMegaParry3",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":4.0503626,
+  "exportDir":"",
+  "name":"CopyrightSndMegaParry3",
+  "parent":{
+    "name":"Deflect",
+    "path":"folders/Sounds/Deflect.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"CopyrightSndMegaParry3.ogg",
+  "volume":1.0,
+}

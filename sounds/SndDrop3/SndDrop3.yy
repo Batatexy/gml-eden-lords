@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"SndDrop3",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.7776644,
+  "exportDir":"",
+  "name":"SndDrop3",
+  "parent":{
+    "name":"Drop",
+    "path":"folders/Sounds/Drop.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"SndDrop3.wav",
+  "volume":1.0,
+}

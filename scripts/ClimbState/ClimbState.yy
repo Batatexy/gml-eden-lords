@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"ClimbState",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"ClimbState",
+  "parent":{
+    "name":"PlayerStates",
+    "path":"folders/Scripts/PlayerStates.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

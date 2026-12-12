@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"SndGrass16",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.37081632,
+  "exportDir":"",
+  "name":"SndGrass16",
+  "parent":{
+    "name":"Grass",
+    "path":"folders/Sounds/Steps/Grass.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"SndGrass16.wav",
+  "volume":0.4,
+}

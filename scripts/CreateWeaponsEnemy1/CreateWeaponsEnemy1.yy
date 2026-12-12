@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"CreateWeaponsEnemy1",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"CreateWeaponsEnemy1",
+  "parent":{
+    "name":"CreateWeapons",
+    "path":"folders/Scripts/CreateWeapons.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
